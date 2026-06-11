@@ -1,0 +1,30 @@
+# Contas e subcontas exibidas no dashboard.
+# Este arquivo NÃO contém secrets: apenas os NOMES das env vars
+# onde as API keys read-only devem ser definidas (.env).
+accounts:
+  - id: main
+    label: Main Account
+    type: main
+    markets:
+      - spot
+      - futures
+    apiKeyEnv: MEXC_MAIN_ACCESS_KEY
+    secretKeyEnv: MEXC_MAIN_SECRET_KEY
+
+  - id: sub_scalp_01
+    label: Sub Scalp 01
+    type: subaccount
+    markets:
+      - spot
+      - futures
+    apiKeyEnv: MEXC_SUB_SCALP_01_ACCESS_KEY
+    secretKeyEnv: MEXC_SUB_SCALP_01_SECRET_KEY
+
+  - id: sub_swing_01
+    label: Sub Swing 01
+    type: subaccount
+    markets:
+      - spot
+      - futures
+    apiKeyEnv: MEXC_SUB_SWING_01_ACCESS_KEY
+    secretKeyEnv: MEXC_SUB_SWING_01_SECRET_KEY

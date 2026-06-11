@@ -1,0 +1,22 @@
+# --- Secrets: nunca commitar ---
+.env
+.env.*
+!.env.example
+*.secret
+*.local.yaml
+
+# --- Go ---
+backend/bin/
+backend/*.exe
+
+# --- Node / Next.js ---
+node_modules/
+frontend/.next/
+frontend/out/
+frontend/coverage/
+*.tsbuildinfo
+npm-debug.log*
+
+# --- Misc ---
+.DS_Store
+*.log
